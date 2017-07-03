@@ -1,0 +1,3 @@
+The most common issue with this extension is being unable to connect when selecting SSL. This is likely due to your browser blocking the request. Since most of the extensions requests will be directly to the IP address instead of the domain, the browser will mark the requests as "INSECURE". To get this to work you simply go to the IP manually in the browser and accept the URL to be safe for browsing:
+
+![](https://raw.githubusercontent.com/taurgis/SynologyStatus/master/images/screenshots/unsafe_error.png)
